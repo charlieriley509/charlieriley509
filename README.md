@@ -1,4 +1,5 @@
-## Hi there 👋
+studying mathematics, chemistry and computer science at A-Level
+learning python, C# and php
 
 <!--
 **charlieriley509/charlieriley509** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
